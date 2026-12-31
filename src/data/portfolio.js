@@ -18,10 +18,10 @@ export const profile = {
   githubHandle: 'alanshibu-ux',
   linkedin: 'https://www.linkedin.com/in/alan-s-h',
   linkedinHandle: 'alan-s-h',
-  // Set to '/profile.jpg' after placing your photo inside the public/ folder
+  // Set to `${import.meta.env.BASE_URL}profile.jpg` after placing your photo inside public/
   profileImage: null,
   // Place your PDF in public/Alan-S-Resume.pdf to enable direct download
-  resumeUrl: '/Alan-S-Resume.pdf',
+  resumeUrl: `${import.meta.env.BASE_URL}Alan-S-Resume.pdf`,
 };
 
 export const navItems = [
